@@ -1,0 +1,9 @@
+{
+  "name": "Fit Tracker — 30 dias",
+  "short_name": "Fit Tracker",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c120f",
+  "theme_color": "#101713",
+  "description": "Acompanhamento pessoal de treinos, hábitos e evolução."
+}
